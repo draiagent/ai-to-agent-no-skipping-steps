@@ -26,6 +26,6 @@ AI 第一次做週報會逐筆查來源，後來卻沿用舊資料，還說「�
 - [圖卡](assets/no-skipping-steps.png) — 金玉武俠風的女性長老版。
 - [版本紀錄](CHANGELOG.md)、[發布說明](docs/release-v0.1.0.md)、[貢獻指南](CONTRIBUTING.md)、[授權](LICENSE)（保留所有權利）。
 
-版本 v0.1.0，2026-12-06。後續可增加不同任務的示範。
+版本 v0.1.1，2026-12-06。後續可增加不同任務的示範。
 
 AI Coach 益力康陳董 x CGM Coach 血糖教練 | 2026 AI to Agent

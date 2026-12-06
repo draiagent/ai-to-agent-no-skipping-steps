@@ -1,7 +1,7 @@
 ---
 name: no-skipping-steps
 description: 查核 AI 工作是否跳步、漏做、沿用舊資料，或在缺少證據時聲稱完成。當使用者要求防 AI 偷懶、查核執行紀錄或複查補件時使用。
-version: 0.1.0
+version: 0.1.1
 ---
 
 # 扮黑臉 Skill｜防 AI 偷懶
