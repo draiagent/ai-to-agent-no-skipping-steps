@@ -24,7 +24,7 @@ AI 第一次做週報會逐筆查來源，後來卻沿用舊資料，還說「�
 - [週報示範](examples/weekly-report.md) — 模擬輸入與預期回報。
 - [網誌文章](docs/blog.md) — 用週報案例說明如何防止跳步。
 - [圖卡](assets/no-skipping-steps.png) — 金玉武俠風的女性長老版。
-- [版本紀錄](CHANGELOG.md)、[發布說明](docs/release-v0.1.0.md)、[貢獻指南](CONTRIBUTING.md)、[授權](LICENSE)（保留所有權利）。
+- [版本紀錄](CHANGELOG.md)、[發布說明](docs/release-v0.1.1.md)、[貢獻指南](CONTRIBUTING.md)、[授權](LICENSE)（保留所有權利）。
 
 版本 v0.1.1，2026-12-06。後續可增加不同任務的示範。
 
